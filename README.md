@@ -1,5 +1,5 @@
 # 💫 About Me:
-Final-year student passionate about Machine Learning and Agentic AI development.<br>Experienced with Next.js, PostgreSQL, Python, C++, and PySpark.<br>Hands-on experience with Docker, basic DevOps, and real-time data streaming using Kafka.<br>Always learning and building.
+Learning ML and Agentic AI development.<br>Experienced with Next.js, PostgreSQL, Python, C++, and PySpark.<br>Hands-on experience with Docker, basic DevOps, and real-time data streaming using Kafka.<br>Always learning and building.
 
 
 ## 🌐 Socials:
