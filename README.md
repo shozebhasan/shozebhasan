@@ -1,5 +1,5 @@
 # 💫 About Me:
-Learning ML and Agentic AI development.<br>Experienced with Next.js, PostgreSQL, Python, C++, and PySpark.<br>Hands-on experience with Docker, basic DevOps, and real-time data streaming using Kafka.<br>Always learning and building.
+Learning ML and Agentic AI development.<br>Experienced with React, Next.js, PostgreSQL, Python, Fast API.<br>Hands-on experience with LLMs and integrating AI APIs in existing systems.<br>Always learning and building.
 
 
 ## 🌐 Socials:
